@@ -26,7 +26,7 @@ void SteppingAction::UserSteppingAction(const G4Step* step)
     //First check if next volume even exists
     if (step->GetTrack()->GetNextVolume()) {
 
-        //Get volume names of pre step point and post step pointye
+        //Get volume names of pre step point
         auto prevolume_name = step->GetPreStepPoint()->GetTouchableHandle()->GetVolume()->GetLogicalVolume()->GetName();
 
 
@@ -44,6 +44,8 @@ void SteppingAction::UserSteppingAction(const G4Step* step)
         //We want to collect first step length in detector to see exponential distribution of step lengths
         //They all will be for one defined starting energy - next steps will have different energies
         //We also want only first primary particles - GetTrackID() == 1 checks this
+        //Track give you access to post step properties of the particle
+
         auto track = step->GetTrack();
         //We select first primary
         if (track->GetTrackID() == 1 &&

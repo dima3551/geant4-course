@@ -37,6 +37,5 @@ void EventAction::EndOfEventAction(const G4Event* event)
 
 
 
-
 }
 

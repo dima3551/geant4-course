@@ -78,7 +78,6 @@ void PrimaryGeneratorAction::GeneratePrimaries(G4Event* anEvent)
     auto nuclei = G4IonTable::GetIonTable()->GetIon(fZ,fA);
     fParticleGun1->SetParticleDefinition(nuclei);
 
-    fParticleGun1->SetParticleMomentumDirection(G4RandomDirection());
     //Set particle source 1 cm from the face
     fParticleGun1->SetParticlePosition(G4ThreeVector(0, 0, 50*mm));
     fParticleGun1->SetParticleEnergy(0.);

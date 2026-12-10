@@ -8,7 +8,7 @@
 #include "Randomize.hh"
 #include <chrono>
 #include <ctime>
-
+#include "FTFP_BERT.hh"
 
 
 //Uncomment this line if you want ui and geometry drawing

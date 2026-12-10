@@ -31,7 +31,6 @@ void SteppingAction::UserSteppingAction(const G4Step* step)
     auto edep = step->GetTotalEnergyDeposit();
     if (edep > 0.) { //skip 0 energy steps
         auto leaf = pv->GetCopyNo();
-        auto time = step->GetPreStepPoint()->GetGlobalTime();
         fEventAction->fLeafs[leaf]+=edep;
         fEventAction->fTotal+=edep;
     }

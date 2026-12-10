@@ -20,9 +20,9 @@
 
 //Switch between the geometries by using these flags
 
-#define BOOLEAN_CLOVER
+//#define BOOLEAN_CLOVER
 
-//#define STL_CLOVER
+#define STL_CLOVER
 
 
 

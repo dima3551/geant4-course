@@ -44,6 +44,7 @@ target_link_libraries(clover_decay_lec5 ${Geant4_LIBRARIES})
 set(SCRIPTS
   vis.mac
   spectrum.txt
+  my_z102.a252
   )
 foreach(_script ${SCRIPTS})
   configure_file(

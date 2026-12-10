@@ -12,7 +12,7 @@
 
 
 //Uncomment this line if you want ui and geometry drawing
-// #define DRAW
+#define DRAW
 
 
 //Simple model of gamma particle source and clover-like detectorhow

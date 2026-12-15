@@ -13,10 +13,10 @@ class G4Event;
 class DetectorConstruction;
 
 //This sets as source nuclide with Z and A transfered from main
-#define NUCLIDE
+//#define NUCLIDE
 
 //This sets as source an alpha particle with energy sampled from the spectrum
-//#define SPECTRUM
+#define SPECTRUM
 
 
 class PrimaryGeneratorAction : public G4VUserPrimaryGeneratorAction

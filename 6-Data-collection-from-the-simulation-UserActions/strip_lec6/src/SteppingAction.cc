@@ -8,8 +8,7 @@
 #include "G4VPhysicalVolume.hh"
 #include "G4VTouchable.hh"
 
-//Uncomment this line to stop and kill alphas when their energy drops below 1 MeV
-// #define KILL_SLOW_ALPHAS
+//Uncomment this line to stop and kill alphas when their energy drops below 1 MeV #define KILL_SLOW_ALPHAS
 
 
 SteppingAction::SteppingAction(EventAction* event, RunAction *run, G4double Xlength, G4int Nstrips) : G4UserSteppingAction(),
